@@ -5,7 +5,7 @@
             "title": "GOT",
             "author": "vikram",
             "total_copies": 30,
-            "available_copies": 20,
+            "available_copies": 17,
             "added_on": "2026-10-19 23:44:58"
         },
         {
@@ -37,7 +37,7 @@
             "title": "Avengers",
             "author": "Marvel",
             "total_copies": 100,
-            "available_copies": 100,
+            "available_copies": 99,
             "added_on": "2026-10-26 19:57:19"
         },
         {
@@ -111,6 +111,33 @@
                     "book_id": "B-5W6ZL",
                     "title": "GOT",
                     "borrow_on": "2026-10-26 20:09:13"
+                }
+            ]
+        },
+        {
+            "id": "M-G3C4W",
+            "name": "pulkit",
+            "email": "jbujn",
+            "borrowed": [
+                {
+                    "book_id": "B-AE2UF",
+                    "title": "Avengers",
+                    "borrow_on": "2026-11-28 14:56:55"
+                },
+                {
+                    "book_id": "B-5W6ZL",
+                    "title": "GOT",
+                    "borrow_on": "2026-11-28 14:56:57"
+                },
+                {
+                    "book_id": "B-5W6ZL",
+                    "title": "GOT",
+                    "borrow_on": "2026-11-28 14:56:57"
+                },
+                {
+                    "book_id": "B-5W6ZL",
+                    "title": "GOT",
+                    "borrow_on": "2026-11-28 14:56:57"
                 }
             ]
         }

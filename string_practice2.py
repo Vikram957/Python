@@ -280,7 +280,7 @@ def count_words(s):
 
     return count+1
 
-print('total words count is:',count_words('Python is easy language'))
+print('total words count is: ',count_words('Python is easy language'))
 
 
 # for more than 1 spaces
@@ -316,4 +316,4 @@ def most_occuring(s):
 
     return ans
 
-print('most occuring character:',most_occuring('vikramsingh'))
+print('mostt occuring character:',most_occuring('vikramsingh'))
