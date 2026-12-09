@@ -250,7 +250,7 @@ def remove_duplicate(s):
 
     return ans
 
-print(remove_duplicate('programming'))
+print(remove_duplicate('programming '))
 
 
 
@@ -265,7 +265,7 @@ def check_digit(s):
             return False
     return True
 
-print('is digit string?',check_digit('232v92'))
+print('is digit string ?',check_digit('232v92'))
 
 
 
