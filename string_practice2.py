@@ -149,7 +149,7 @@ def check_equal(s1,s2):
     return 'Both strings are equal'
 
 
-print(check_equal('Vikram','VikraM'))
+print(check_equal('Vikram ','VikraM'))
 
 
 
