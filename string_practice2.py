@@ -144,7 +144,7 @@ def check_equal(s1,s2):
     
     for i in s1.lower():
         if i not in s2.lower():
-            return 'Both strings are Not equal'
+            return 'Both strings are Not equall'
 
     return 'Both strings are equal'
 
